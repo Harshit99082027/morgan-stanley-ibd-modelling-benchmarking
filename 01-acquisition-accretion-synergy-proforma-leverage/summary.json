@@ -1,0 +1,14 @@
+{
+  "scenarios": 240,
+  "accretive_share_pct": 36.7,
+  "median_accretion_pct": -2.2,
+  "median_breakeven_synergy_pct_revenue": 5.8,
+  "breakeven_above_4pct_share_pct": 58.8,
+  "median_pro_forma_leverage_x": 2.95,
+  "leverage_above_3_5x_share_pct": 21.7,
+  "high_pe_median_accretion_pct": -6.6,
+  "low_pe_median_accretion_pct": 3.0,
+  "debt_heavy_median_accretion_pct": -5.1,
+  "stock_heavy_median_accretion_pct": -3.2,
+  "debt_heavy_median_leverage_x": 3.15
+}

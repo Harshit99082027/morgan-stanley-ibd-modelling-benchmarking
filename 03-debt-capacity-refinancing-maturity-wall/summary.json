@@ -1,0 +1,12 @@
+{
+  "issuers": 160,
+  "median_leverage_x": 2.6,
+  "median_headroom_x_ebitda": 0.92,
+  "no_headroom_share_pct": 20.0,
+  "coverage_bound_share_pct": 11.2,
+  "median_due_within_2y_share_pct": 36.0,
+  "wall_at_least_40pct_share_pct": 38.1,
+  "median_refi_extra_interest_pct_ebitda": 1.31,
+  "heavy_wall_median_refi_pct_ebitda": 1.98,
+  "median_interest_coverage_x": 4.6
+}
